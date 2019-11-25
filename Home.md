@@ -4,6 +4,7 @@ Welcome to the opencv_study wiki!
 ### How to build opencv with vs2015
 
 #### 1, Install Cmake 3.8.2
+   from https://cmake.org/files/v3.8/
 #### 2, Config, 
    Where is the source code : D:/opencv-3.2.0/opencv/sources\n
    where is build the binaries : D:/opencv-3.2.0/opencv/newbuild\n
