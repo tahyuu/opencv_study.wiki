@@ -6,26 +6,25 @@ Welcome to the opencv_study wiki!
 #### 1, Install Cmake 3.8.2
    from https://cmake.org/files/v3.8/
 #### 2, Config, 
-   Where is the source code : D:/opencv-3.2.0/opencv/sources\n
-   where is build the binaries : D:/opencv-3.2.0/opencv/newbuild\n
-   Config\n
-   OPENCV_EXTRA_MODULES_APTH: D:/opencv_contrib-3.2.0/opencv_contrib-3.2.0/modules\n
-   Download the[D:\opencv_contrib-3.2.0\opencv_contrib-3.2.0\modules\dnn\cmake\download_protobuf.cmake] \n
-   https://github.com/google/protobuf/releases/download/v3.1.0/protobuf-cpp-3.1.0.tar.gz\n
+   Where is the source code : D:/opencv-3.2.0/opencv/sources<br>
+   where is build the binaries : D:/opencv-3.2.0/opencv/newbuild<br>
+   Config<br>
+   OPENCV_EXTRA_MODULES_APTH: D:/opencv_contrib-3.2.0/opencv_contrib-3.2.0/modules<br>
+   Download the[D:\opencv_contrib-3.2.0\opencv_contrib-3.2.0\modules\dnn\cmake\download_protobuf.cmake] <br>
+   https://github.com/google/protobuf/releases/download/v3.1.0/protobuf-cpp-3.1.0.tar.gz<br>
    copy it to D:\opencv_contrib-3.2.0\opencv_contrib-3.2.0\modules\dnn\.download\bd5e3eed635a8d32e2b99658633815ef\v3.1.0
 #### 3, Geneate
-#### 3, Open Project it with vs2015
+#### 4, Open Project it with vs2015
    solution-->Cmake Targets-->INTALL-->left click mouse -->build(rebuild)\n
    builded file in newbuild/install \n
 
-#### 4, Config Enviroment
+#### 5, Config Enviroment
 ```
     D:\opencv-3.2.0\opencv\newbuild\install\x86\vc14\bin   add to path of enviroment.
     view-->other window -- > proerty window --> debug win32 --> microsoft cpp.wind32.user--> left click --> proerty--> include path -->D:\opencv-3.2.0\opencv\newbuild\install\include\opencv; D:\opencv-3.2.0\opencv\newbuild\install\include\opencv2;D:\opencv-3.2.0\opencv\newbuild\install\include;
     lib path --> D:\opencv-3.2.0\opencv\newbuild\install\x86\vc14\lib
     link machine--> input --> depency lib --> 
-```
-```
+
 opencv_aruco320d.lib
 opencv_photo320d.lib
 opencv_bgsegm320d.lib
