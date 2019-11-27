@@ -2,7 +2,7 @@ Welcome to the opencv_study wiki!
 
 
 ### How to build opencv with vs2015
-
+#### 0，Install VS2015 C++,Make sure already install C++ Lib
 #### 1, Install Cmake 3.8.2
    from https://cmake.org/files/v3.8/
 #### 2, Config, 
